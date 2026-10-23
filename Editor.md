@@ -51,3 +51,9 @@ Ctrl+1/2/3/4 selects Select/Gizmo/Array/Contour. Space opens the tools menu; F3 
 **Common mistake:** a short stationary MMB click removes the hovered unlocked part in the relevant modes; MMB dragging orbits. Delete removes the hovered part while placing and selected parts otherwise. Undo an accidental removal, then check the mode.
 
 **Limit:** viewport pointer wrapping still needs edge/focus/window regression coverage. The pending-warp confirmation fix from source322 is included in installed .280, but ordinary physical-mouse acceptance is still open. The limited native editor/import checks do not close pointer-edge, focus, or visual acceptance.
+
+## Current interface capture
+
+![Actual BuildWorks editor or import review in Russian UI](https://raw.githubusercontent.com/wiki/MaikiOS/BuildWorks/media/editor-native-280-ru.png)
+
+*Real .280 editor, Russian UI, controlled composition of the actual editor camera and Canvas. Not an OS/backbuffer screenshot. It shows this two-wall editor state, not mouse-driven construction, payment, persistence, or multiplayer.*

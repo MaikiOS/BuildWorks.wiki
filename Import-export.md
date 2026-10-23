@@ -52,4 +52,12 @@ Enable **Choose group** in the export window, mark saved cards, review the selec
 
 Visual limitation324: the black capture is excluded and Exchange font warnings remain under investigation. Readable labels and a final null-font state cannot be inferred from inspect text alone. Exact first-card focus, hammer import, and Back during asynchronous inspection/preparation remain open.
 
-The font review found a nonempty native template and a likely Awake-before-assignment cause for 64 warnings; final Exchange font/mesh was not sampled. Regression/final null-font and complete readability are not established.
+At checkpoint324, the font review found a nonempty template and a likely Awake-before-assignment cause for 64 warnings; final Exchange font/mesh was not sampled then. [Capture325 below](#capture325) now verifies the sampled fonts/materials and visible text in this one state. Other states, complete readability, and regression claims remain open.
+
+<a id="capture325"></a>
+
+## Current interface capture
+
+![Actual BuildWorks editor or import review in Russian UI](https://raw.githubusercontent.com/wiki/MaikiOS/BuildWorks/media/import-review-native-280-ru.png)
+
+*Real .280 import review, Russian UI: three documents and one deliberately invalid skipped file. Controlled native camera/Canvas composition, not an OS screenshot. Confirm import was not pressed for this capture; it does not prove a new archive or completed import.*

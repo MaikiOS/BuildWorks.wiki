@@ -36,7 +36,7 @@ Sources: `artifacts/checkpoint-324/candidate-manifest.json`, `localization.log`,
 
 Source, automated CPU/Workbench checks, installed DLL, Valheim state, rendered image, owner acceptance, and host+remote are separate levels. This wiki does not turn an old PASS into proof for a newer build.
 
-The images were inspected; the historical GIF was inspected through a six-frame contact sheet, not every frame or the complete recovery. Media hashes and sources are recorded. Current in-game footage remains missing. Publication of documentation is not acceptance of the mod.
+The images were inspected; the historical GIF was inspected through a six-frame contact sheet, not every frame or the complete recovery. Media hashes and sources are recorded. Current .280 editor/review images are provided below; gameplay construction footage remains missing. Publication of documentation is not acceptance of the mod.
 
 ## Maintaining the bundle
 
@@ -52,6 +52,17 @@ Historical laboratory images must stay explicitly identified. Never replace miss
 
 ## Current visual and input limitations
 
-Checkpoint324 does not verify exact first-card focus, the hammer import entry, review Back during inspection/preparation, volume resizing, or all timing/reload cases. The black editor-draft image is excluded. Logs contain ReadPixels outside drawing frame and LiberationSans SDF/missing Font Asset warnings affecting Exchange labels. Read-only FONT_324_REVIEW found 64 font warnings and a likely active-Awake-before-font-assignment cause. The inspected native Valheim font template was nonempty, but final Exchange label fonts/materials/meshes were not sampled. Neither a regression nor persistent final null-font state is established; these warnings do not replace final visual validation, and inspect text alone does not prove readable labels. No error-free or complete visual acceptance is claimed.
+Checkpoint324 does not verify exact first-card focus, the hammer import entry, review Back during inspection/preparation, volume resizing, or all timing/reload cases. The black editor-draft image is excluded. Logs contain ReadPixels outside drawing frame and LiberationSans SDF/missing Font Asset warnings affecting Exchange labels. Read-only FONT_324_REVIEW found 64 font warnings and a likely active-Awake-before-font-assignment cause. At checkpoint324 the inspected template was nonempty, but final Exchange label fonts/materials/meshes were not sampled. [Limited capture325 below](#capture325) now verifies the sampled fonts/materials and visible glyphs for its two specific states; other states remain open. Neither a regression nor persistent final null-font state is established; these warnings do not replace final visual validation, and inspect text alone does not prove readable labels. No error-free or complete visual acceptance is claimed.
 
 Font review source: `artifacts/parallel-release-20261023/FONT_324_REVIEW.md`. Its initialization-order explanation remains an inference, not a newly tested production fix.
+
+
+<a id="capture325"></a>
+
+## Limited native capture325
+
+Two actual running .280 UI states are now available: the two-wall editor and an import review with three documents plus one deliberately invalid skipped file. They use controlled composition of full-size editor-camera rendering and the actual Canvas, with a same-region copy; they are not OS/backbuffer screenshots. Camera rect/projection and Canvas corners were restored; reentry was [1,1,1]. Source metadata and original pixels were inspected. The import capture did not press Confirm or create a new archive.
+
+The review samples 24 Exchange text records, including Choose, Original, and Documents and categories, with nonempty font/material and positive character counts for those named controls. This is bounded evidence for the captured state, not acceptance of every label, physical mouse interaction, a complete import/build/reload cycle, or multiplayer. Earlier black324 and wrong-inset115236 images remain excluded. The historical Workbench picture remains historical.
+
+The coordinator reports normal quit and verified bridge restoration; this worker checked image/metadata hashes and inspected pixels. Independent CAPTURE_325_NATIVE_REVIEW passed for these two specific images, capture restoration, and subsequent cleanup/file audit. For the sampled controls in these states, nonempty font/material and visible glyphs are now evidenced; this does not close every label, end-of-scroll, resolution, or renderer case. Technical JSON, identities, logs and saves are not bundled.

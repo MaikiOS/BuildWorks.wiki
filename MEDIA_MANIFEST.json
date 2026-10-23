@@ -72,10 +72,83 @@
         "Visual-history.md",
         "Visual-history-RU.md"
       ]
+    },
+    {
+      "page": "Editor.md",
+      "used_on": [
+        "Editor.md",
+        "Editor-RU.md"
+      ],
+      "file": "media/editor-native-280-ru.png",
+      "source": "artifacts/checkpoint-325/run-120219/editor-37376-e5b641572f5f4b199956ca640ad70cd3.png",
+      "source_metadata": "artifacts/checkpoint-325/run-120219/editor-37376-e5b641572f5f4b199956ca640ad70cd3.json",
+      "date": "2026-10-23",
+      "version": "BuildWorks0.19.280.0",
+      "status": "controlled-native-camera-and-Canvas",
+      "proves": "Only the displayed editor/review state; not OS screenshot, payment, reload, ordinary mouse or multiplayer",
+      "currency": "Current .280 capture325; scoped independent review passed",
+      "viewed": true,
+      "sha256": "b09ba5c72f002e6ceaca3f9cc9d8e0c7c4bfdf571be8cc26e820f852e095d304",
+      "source_sha256": "b09ba5c72f002e6ceaca3f9cc9d8e0c7c4bfdf571be8cc26e820f852e095d304",
+      "metadata_sha256": "74e13838ac80d8ffe484177842913a11ffa60f1dbcc8ed23f4377c1230460a05",
+      "capture": {
+        "controlledNativeComposite": true,
+        "osScreenshot": false,
+        "size": [
+          3440,
+          1440
+        ],
+        "restored": true,
+        "reentry": [
+          1,
+          1,
+          1
+        ]
+      },
+      "acceptance_source": "artifacts/parallel-release-20261023/CAPTURE_325_NATIVE_REVIEW.md"
+    },
+    {
+      "page": "Import-export.md",
+      "used_on": [
+        "Import-export.md",
+        "Import-export-RU.md"
+      ],
+      "file": "media/import-review-native-280-ru.png",
+      "source": "artifacts/checkpoint-325/run-120219/editor-114060-f4e1adcaba304587854fef4c7047830f.png",
+      "source_metadata": "artifacts/checkpoint-325/run-120219/editor-114060-f4e1adcaba304587854fef4c7047830f.json",
+      "date": "2026-10-23",
+      "version": "BuildWorks0.19.280.0",
+      "status": "controlled-native-camera-and-Canvas",
+      "proves": "Only the displayed editor/review state; not OS screenshot, payment, reload, ordinary mouse or multiplayer",
+      "currency": "Current .280 capture325; scoped independent review passed",
+      "viewed": true,
+      "sha256": "7b3142832cad877e515b7315a197c1d4f9375e257ff3f33222babf86edab5a9e",
+      "source_sha256": "7b3142832cad877e515b7315a197c1d4f9375e257ff3f33222babf86edab5a9e",
+      "metadata_sha256": "dcde6d06d35d798c0779287824b7fa1442a017091806b300883c8f320e8cf44d",
+      "capture": {
+        "controlledNativeComposite": true,
+        "osScreenshot": false,
+        "size": [
+          3440,
+          1440
+        ],
+        "restored": true,
+        "reentry": [
+          1,
+          1,
+          1
+        ]
+      },
+      "acceptance_source": "artifacts/parallel-release-20261023/CAPTURE_325_NATIVE_REVIEW.md"
     }
   ],
   "guide_installed_version": "0.19.280.0",
   "installed_english_label_matches": 1138,
-  "new_current_game_media": false,
-  "excluded_capture": "checkpoint324 editor-draft capture: black; not bundled or used as visual evidence"
+  "excluded_capture": "checkpoint324 editor-draft capture: black; not bundled or used as visual evidence",
+  "parent_wiki_commit": "cb4bb956db372196c35fd002937f3915175d6d6f",
+  "update": "325 controlled native camera/Canvas captures",
+  "publication_readiness": "scoped native-media review passed; awaiting coordinator integration review",
+  "acceptance_source": "artifacts/parallel-release-20261023/CAPTURE_325_NATIVE_REVIEW.md",
+  "controlled_current_native_media_added": 2,
+  "new_OS_screenshots": false
 }
