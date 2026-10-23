@@ -1,5 +1,8 @@
 # Missing parts and warnings
 
+**English** | [Русский](https://github.com/MaikiOS/BuildWorks/wiki/Missing-parts-RU)
+
+
 [Home](https://github.com/MaikiOS/BuildWorks/wiki/Home) · [Editor](https://github.com/MaikiOS/BuildWorks/wiki/Editor)
 
 ## Purpose and starting point

@@ -1,5 +1,8 @@
 # Historical v11 visual study
 
+**English** | [Русский](https://github.com/MaikiOS/BuildWorks/wiki/Visual-history-RU)
+
+
 [Home](https://github.com/MaikiOS/BuildWorks/wiki/Home) · [Current construction workflow](https://github.com/MaikiOS/BuildWorks/wiki/Construction-project)
 
 **Historical Unity laboratory, 8 October 2026. Not Valheim and not current QA .280.** This recording includes the old separate white mist. On 22 October the owner authorised disabling that mist in the game path. The GIF documents the origin of the idea, not today's gameplay.

@@ -1,5 +1,8 @@
 # Editor tools, axes, snapping, and camera
 
+**English** | [Русский](https://github.com/MaikiOS/BuildWorks/wiki/Editor-RU)
+
+
 [Home](https://github.com/MaikiOS/BuildWorks/wiki/Home) · [Saving](https://github.com/MaikiOS/BuildWorks/wiki/Catalog)
 
 ## Purpose and starting point

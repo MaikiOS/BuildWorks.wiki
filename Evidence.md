@@ -1,5 +1,8 @@
 # Evidence and wiki maintenance
 
+**English** | [Русский](https://github.com/MaikiOS/BuildWorks/wiki/Evidence-RU)
+
+
 [Home](https://github.com/MaikiOS/BuildWorks/wiki/Home) · [Capture plan](https://github.com/MaikiOS/BuildWorks/wiki/MEDIA_PLAN)
 
 ## Version boundary
@@ -27,7 +30,7 @@ Paths in this table are relative to the source repository, not links to files bu
 
 ## Evidence levels
 
-The coordinator reports that the limited .280 native run checked import-result routing for three documents plus one skipped file, Back-to-review, and preservation of the editor draft/Undo/Redo. The native summary confirms unchanged inventory and verified restoration of three bridge files. Two failed diagnostic field probes are retained in that report; this is not a clean whole-module PASS. The editor-draft capture was black and is excluded from this wiki. Ordinary mouse use, complete visual scope, and multiplayer remain unverified.
+The coordinator reports that the limited .280 native run checked import-result routing for three documents plus one skipped file, Back-to-review, and preservation of the editor draft/Undo/Redo. The native summary confirms matching bridge-visible inventory fields (full customData, native packages, and quality were not verified) and verified restoration of three bridge files. Two failed diagnostic field probes are retained in that report; this is not a clean whole-module PASS. The editor-draft capture was black and is excluded from this wiki. Ordinary mouse use, complete visual scope, and multiplayer remain unverified.
 
 Sources: `artifacts/checkpoint-324/candidate-manifest.json`, `localization.log`, `native-summary.json`, and `ValheimQA/artifacts/20261023-104053/bepinex.log`/`restore.json` (the latter paths are from the profile workspace). The initial checkpoint324 text still said the game result was pending; the later coordinator report and native artifacts are kept distinct from that earlier state.
 
@@ -46,3 +49,9 @@ The images were inspected; the historical GIF was inspected through a six-frame 
 The publication bundle has separate GitHub Wiki URLs while the portable copy retains local links. GitHub's documented Markdown wiki link format is a full wiki-page URL: [Editing wiki content](https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content).
 
 Historical laboratory images must stay explicitly identified. Never replace missing gameplay footage with an unlabeled prototype or generated UI screenshot.
+
+## Current visual and input limitations
+
+Checkpoint324 does not verify exact first-card focus, the hammer import entry, review Back during inspection/preparation, volume resizing, or all timing/reload cases. The black editor-draft image is excluded. Logs contain ReadPixels outside drawing frame and LiberationSans SDF/missing Font Asset warnings affecting Exchange labels. Read-only FONT_324_REVIEW found 64 font warnings and a likely active-Awake-before-font-assignment cause. The inspected native Valheim font template was nonempty, but final Exchange label fonts/materials/meshes were not sampled. Neither a regression nor persistent final null-font state is established; these warnings do not replace final visual validation, and inspect text alone does not prove readable labels. No error-free or complete visual acceptance is claimed.
+
+Font review source: `artifacts/parallel-release-20261023/FONT_324_REVIEW.md`. Its initialization-order explanation remains an inference, not a newly tested production fix.

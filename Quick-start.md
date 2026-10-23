@@ -1,5 +1,8 @@
 # Your first blueprint
 
+**English** | [Русский](https://github.com/MaikiOS/BuildWorks/wiki/Quick-start-RU)
+
+
 [Home](https://github.com/MaikiOS/BuildWorks/wiki/Home) · [Files and sharing](https://github.com/MaikiOS/BuildWorks/wiki/Import-export) · [Editor](https://github.com/MaikiOS/BuildWorks/wiki/Editor)
 
 ## Purpose and starting point

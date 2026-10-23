@@ -1,5 +1,8 @@
 # Missing gameplay footage
 
+**English** | [Русский](https://github.com/MaikiOS/BuildWorks/wiki/MEDIA_PLAN-RU)
+
+
 [Home](https://github.com/MaikiOS/BuildWorks/wiki/Home) · [Media manifest](https://raw.githubusercontent.com/wiki/MaikiOS/BuildWorks/MEDIA_MANIFEST.json)
 
 This is a capture backlog, not completed footage or permission to expand QA. The coordinator uses the existing isolated stand and records the installed version. No grants, catalogue/world resets, or replacement saves are justified by a screenshot. Payment/removal and multiplayer need their separately prepared authorised scenarios.

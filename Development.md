@@ -1,5 +1,8 @@
 # Future development
 
+**English** | [Русский](https://github.com/MaikiOS/BuildWorks/wiki/Development-RU)
+
+
 [Home](https://github.com/MaikiOS/BuildWorks/wiki/Home)
 
 These are roadmap directions, not first-release commitments or dates. The priority is the standalone blueprint workflow and durable paid construction with a board, cancellation, refunds, and in-game validation. Broader building contents and shared use follow.

@@ -1,5 +1,8 @@
 # Installation and safe updates
 
+**English** | [Русский](https://github.com/MaikiOS/BuildWorks/wiki/Installation-RU)
+
+
 [Home](https://github.com/MaikiOS/BuildWorks/wiki/Home) · [First blueprint](https://github.com/MaikiOS/BuildWorks/wiki/Quick-start)
 
 ## Purpose and starting point

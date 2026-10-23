@@ -1,5 +1,8 @@
 # Import, export, and Share
 
+**English** | [Русский](https://github.com/MaikiOS/BuildWorks/wiki/Import-export-RU)
+
+
 [Home](https://github.com/MaikiOS/BuildWorks/wiki/Home) · [Missing parts](https://github.com/MaikiOS/BuildWorks/wiki/Missing-parts)
 
 ## Purpose and starting point
@@ -46,3 +49,7 @@ Enable **Choose group** in the export window, mark saved cards, review the selec
 **Expected result:** a file containing the saved version. This does not publish it to the server and is not direct in-game player transfer; that workflow remains unfinished.
 
 **Common failure:** the file was saved but the catalogue did not refresh. Use **Refresh catalogue** instead of importing again. If the portable file failed, retry Share without creating a new card. The share folder may not exist before the first save/share and is not an automatic import source.
+
+Visual limitation324: the black capture is excluded and Exchange font warnings remain under investigation. Readable labels and a final null-font state cannot be inferred from inspect text alone. Exact first-card focus, hammer import, and Back during asynchronous inspection/preparation remain open.
+
+The font review found a nonempty native template and a likely Awake-before-assignment cause for 64 warnings; final Exchange font/mesh was not sampled. Regression/final null-font and complete readability are not established.

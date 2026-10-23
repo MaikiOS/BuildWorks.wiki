@@ -1,5 +1,8 @@
 # Troubleshooting
 
+**English** | [Русский](https://github.com/MaikiOS/BuildWorks/wiki/Troubleshooting-RU)
+
+
 [Home](https://github.com/MaikiOS/BuildWorks/wiki/Home)
 
 ## Before you start

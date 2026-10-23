@@ -1,5 +1,8 @@
 # Select a building in the world
 
+**English** | [Русский](https://github.com/MaikiOS/BuildWorks/wiki/World-selection-RU)
+
+
 [Home](https://github.com/MaikiOS/BuildWorks/wiki/Home) · [First blueprint](https://github.com/MaikiOS/BuildWorks/wiki/Quick-start)
 
 ## Purpose and starting point

@@ -1,5 +1,8 @@
 # BuildWorks Wiki
 
+**English** | [Русский](https://github.com/MaikiOS/BuildWorks/wiki/Home-RU)
+
+
 BuildWorks helps you capture buildings as blueprints, edit their individual parts, and construct real Valheim objects using normal resources and permissions.
 
 **Development guide · 23 October 2026.** The inspected installed plugin is **0.19.280.0**, matching the frozen QA build. A limited in-game editor/import check is reported; this is not acceptance of the complete mod. Public packages may contain fewer features. Start with [Installation](https://github.com/MaikiOS/BuildWorks/wiki/Installation), and check your package's requirements.

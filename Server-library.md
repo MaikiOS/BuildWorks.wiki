@@ -1,5 +1,8 @@
 # Server library and player exchange
 
+**English** | [Русский](https://github.com/MaikiOS/BuildWorks/wiki/Server-library-RU)
+
+
 [Home](https://github.com/MaikiOS/BuildWorks/wiki/Home) · [File sharing](https://github.com/MaikiOS/BuildWorks/wiki/Import-export)
 
 **Validation boundary:** the panel and in-process checks exist; host+remote, live permission refusals, reconnect, and restart are not yet accepted. New offer/receipt foundations in source do not mean direct player transfer is connected. Use **Share** files for ordinary exchange.

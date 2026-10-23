@@ -1,8 +1,11 @@
 {
   "schema": 1,
   "prepared_on": "2026-10-23",
-  "language": "en",
-  "publication": "Prepared for owner-authorised GitHub Wiki publication by coordinator",
+  "language": [
+    "en",
+    "ru"
+  ],
+  "publication": "Bilingual GitHub Wiki update; shared media, installed .280 boundaries",
   "media": [
     {
       "page": "Editor.md",
@@ -17,7 +20,11 @@
       "viewed": true,
       "sha256": "89a7217d8f8043f0328db9eb08b4ef10c266c3cc72df8b986b094ee3f876f912",
       "source_sha256": "89a7217d8f8043f0328db9eb08b4ef10c266c3cc72df8b986b094ee3f876f912",
-      "provenance_report": "artifacts/ui-runtime/verification-status.json"
+      "provenance_report": "artifacts/ui-runtime/verification-status.json",
+      "used_on": [
+        "Editor.md",
+        "Editor-RU.md"
+      ]
     },
     {
       "page": "Visual-history.md",
@@ -32,7 +39,11 @@
       "viewed": true,
       "sha256": "2e38fb126aa1e3f426a1fb3330e88ea2096f23c91227449d14908d17d7cf4f0a",
       "source_sha256": "2e38fb126aa1e3f426a1fb3330e88ea2096f23c91227449d14908d17d7cf4f0a",
-      "provenance_report": "artifacts/fog-ghost-study/wall-11/owner-approval-11.json"
+      "provenance_report": "artifacts/fog-ghost-study/wall-11/owner-approval-11.json",
+      "used_on": [
+        "Visual-history.md",
+        "Visual-history-RU.md"
+      ]
     },
     {
       "page": "Visual-history.md",
@@ -56,7 +67,11 @@
         360
       ],
       "conversion": "Existing video, first 6 seconds; ffmpeg CPU fps/scale/palettegen/paletteuse; no game launch",
-      "view_method": "Six-frame contact sheet reviewed: ../gif-review.png; temporal completeness not asserted"
+      "view_method": "Six-frame contact sheet reviewed: ../gif-review.png; temporal completeness not asserted",
+      "used_on": [
+        "Visual-history.md",
+        "Visual-history-RU.md"
+      ]
     }
   ],
   "guide_installed_version": "0.19.280.0",
