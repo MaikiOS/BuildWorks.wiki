@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "prepared_on": "2026-10-23",
+  "language": "en",
+  "publication": "Prepared for owner-authorised GitHub Wiki publication by coordinator",
+  "media": [
+    {
+      "page": "Editor.md",
+      "file": "media/transform-workbench.png",
+      "source": "artifacts/ui-runtime/transform-1280x720-100.png",
+      "source_base": "BuildWorks",
+      "date": "2026-10-16",
+      "version": "UI Workbench; build number not established",
+      "status": "laboratory",
+      "proves": "Real editor controls and transform fields; not native placement or reload",
+      "currency": "Historical English UI; original sample object names remain untranslated",
+      "viewed": true,
+      "sha256": "89a7217d8f8043f0328db9eb08b4ef10c266c3cc72df8b986b094ee3f876f912",
+      "source_sha256": "89a7217d8f8043f0328db9eb08b4ef10c266c3cc72df8b986b094ee3f876f912",
+      "provenance_report": "artifacts/ui-runtime/verification-status.json"
+    },
+    {
+      "page": "Visual-history.md",
+      "file": "media/lab-v11-contact.png",
+      "source": "artifacts/fog-ghost-study/wall-11/02-contact.png",
+      "source_base": "BuildWorks",
+      "date": "2026-10-08",
+      "version": "approved isolated lab v11",
+      "status": "laboratory-historical",
+      "proves": "Historical laboratory contact; not Valheim or the complete recovery",
+      "currency": "Older separate white mist; history page only",
+      "viewed": true,
+      "sha256": "2e38fb126aa1e3f426a1fb3330e88ea2096f23c91227449d14908d17d7cf4f0a",
+      "source_sha256": "2e38fb126aa1e3f426a1fb3330e88ea2096f23c91227449d14908d17d7cf4f0a",
+      "provenance_report": "artifacts/fog-ghost-study/wall-11/owner-approval-11.json"
+    },
+    {
+      "page": "Visual-history.md",
+      "file": "media/lab-v11-history.gif",
+      "source": "artifacts/fog-ghost-study/wall-11/wall-11-cross.mp4",
+      "source_base": "BuildWorks",
+      "date": "2026-10-08",
+      "version": "approved isolated lab v11",
+      "status": "laboratory-historical",
+      "proves": "Historical laboratory contact; not Valheim or the complete recovery",
+      "currency": "Older separate white mist; history page only",
+      "viewed": true,
+      "sha256": "7ad84c2b3e74517e1ee4cee0d03bc8cf4ac8878a78cb669c86b36ccb7061ac4f",
+      "source_sha256": "e1a222789250e08fa65b2f654ec07058dddc2bf02b7c91294e12e803cb741fb1",
+      "provenance_report": "artifacts/fog-ghost-study/wall-11/owner-approval-11.json",
+      "static_alternative": "media/lab-v11-contact.png",
+      "duration_seconds": 6,
+      "fps": 8,
+      "size": [
+        640,
+        360
+      ],
+      "conversion": "Existing video, first 6 seconds; ffmpeg CPU fps/scale/palettegen/paletteuse; no game launch",
+      "view_method": "Six-frame contact sheet reviewed: ../gif-review.png; temporal completeness not asserted"
+    }
+  ],
+  "guide_installed_version": "0.19.280.0",
+  "installed_english_label_matches": 1138,
+  "new_current_game_media": false,
+  "excluded_capture": "checkpoint324 editor-draft capture: black; not bundled or used as visual evidence"
+}

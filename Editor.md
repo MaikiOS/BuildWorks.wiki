@@ -1,0 +1,50 @@
+# Editor tools, axes, snapping, and camera
+
+[Home](https://github.com/MaikiOS/BuildWorks/wiki/Home) · [Saving](https://github.com/MaikiOS/BuildWorks/wiki/Catalog)
+
+## Purpose and starting point
+
+The editor changes a document in a separate viewport: its temporary parts are not yet built in the world. Open your variant, select a part with LMB, and press F. Finish typing in a text field before using shortcuts. The footer shows actions available in the current mode.
+
+## Move, rotate, and scale
+
+1. Press **Ctrl+2** for the gizmo: drag its arrows/rings with LMB. Alt+arrow drag copies while moving.
+2. Use **G** for temporary Move, **R** for Rotate, or **S** for Scale.
+3. Constrain with **X/Y/Z**. Repeating the active axis switches world/local coordinates. In G/S, X followed by Z selects XZ; R rotates around one axis. Shift+axis excludes that axis for a movement plane.
+4. Enter exact values in Tool Parameters. Positive component scale is supported from 1–1000%; **Keep proportions** controls linked sizing.
+5. Enter/LMB confirms, Esc precisely cancels the preview, Ctrl+Z undoes a completed action, and Ctrl+Y redoes it. Save with Ctrl+S or create a separate variant.
+
+![Historical Workbench editor showing the gizmo, transform fields, object tree, and shortcut footer](https://raw.githubusercontent.com/wiki/MaikiOS/BuildWorks/media/transform-workbench.png)
+
+*Real UI Workbench capture, 16 October 2026, 1280×720. Controls are in English; original sample object names are retained. This laboratory image does not prove current Valheim placement or reload behaviour.*
+
+## Surface movement, anchors, and snapping
+
+G looks for a real surface on another part, excluding selected parts; without a hit it cannot confirm. P explicitly selects the screen plane. On a surface, Q/E changes the source snap point and the wheel changes rotation. Hold N to temporarily ignore the assigned placement support.
+
+The transform pivot and placement anchor are different settings. A saved free anchor is an independent object; temporary A/B points are not a substitute. For unexpected rotations, check axes and anchors first. Normal world auto-snapping and the composite/editor path differ; one good joint does not verify every rotated prefab.
+
+## Camera
+
+| Action | Controls |
+| --- | --- |
+| Orbit | MMB drag |
+| Pan | Shift+MMB drag |
+| Zoom | Wheel; Ctrl+wheel during placement/surface movement |
+| Free look and flight | Hold RMB; WASD and Q/E, Shift for faster movement |
+| Frame selection / all | F / Home |
+| See through occluding parts | F7 |
+
+Use **Camera → Inside the building** for interior work. See-through temporarily removes obstructing unselected editor parts; it does not change saved visibility, materials, or the world.
+
+## Selection, visibility, and repetition
+
+Ctrl/Shift+LMB changes the selection; A/Ctrl+A selects all, Ctrl+G groups, and Ctrl+D duplicates. H hides the selection, Shift+H isolates it, Ctrl+H shows everything except it, and Alt+H reveals all.
+
+Ctrl+1/2/3/4 selects Select/Gizmo/Array/Contour. Space opens the tools menu; F3 opens search. Array repeats a part/group; Contour follows a connected support chain. Choose a mode, review count/spacing in the preview, confirm, and save. A persistently editable Array operation remains future work: existing copies do not promise that link.
+
+**Expected result:** a completed operation creates one history step; cancellation restores the document.
+
+**Common mistake:** a short stationary MMB click removes the hovered unlocked part in the relevant modes; MMB dragging orbits. Delete removes the hovered part while placing and selected parts otherwise. Undo an accidental removal, then check the mode.
+
+**Limit:** viewport pointer wrapping still needs edge/focus/window regression coverage. The pending-warp confirmation fix from source322 is included in installed .280, but ordinary physical-mouse acceptance is still open. The limited native editor/import checks do not close pointer-edge, focus, or visual acceptance.

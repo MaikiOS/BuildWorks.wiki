@@ -1,0 +1,48 @@
+# Import, export, and Share
+
+[Home](https://github.com/MaikiOS/BuildWorks/wiki/Home) · [Missing parts](https://github.com/MaikiOS/BuildWorks/wiki/Missing-parts)
+
+## Purpose and starting point
+
+Import makes a working copy; export transfers a saved document. Use files you have permission to use, and save edits before exporting. Conversion does not grant redistribution rights to another author's library or extracted game assets.
+
+## Import one file
+
+1. Open **Import file** from the hammer or editor catalogue.
+2. Browse to a file or enter its full path. Internal `.buildworks.json`/ZIP and declared `.blueprint`/`.vbuild` dialects are supported. An extension alone does not prove that every dialect is supported. OBJ/FBX/glTF and terrain transfer are outside this module.
+3. Read the review of parts, missing records, and contents options. Unknown data can be archived without restoring its behaviour.
+4. Keep source categories or choose an existing/new common category. Reviewing alone does not change the library.
+5. Select **Confirm import**. Wait through the stages; elapsed seconds are not an estimated completion time.
+6. Inspect the result card. If the single-file background operation continued after the window closed, find its result in the catalogue when it finishes.
+
+**Expected result:** a separate managed import; the original stays unchanged. Importing does not build a house or grant resources.
+
+## Import a group
+
+1. Select **Choose group**, then mark files. The current limit label specifies 1–32 files/blueprints and up to 64 MiB of source data in total.
+2. Review the group, then open **Documents and categories**.
+3. Deselect unwanted documents and set individual categories if needed. **Src** restores the source category; an empty field inherits the common/source category. Select **Apply selection**.
+4. Check the final composition and intended catalogue result, then confirm. Read skipped-file diagnostics: a selected path does not necessarily produce a document.
+
+The group is committed as one archive. Closing before the write cancels the batch; an already published archive remains. This differs from single-file background import. Installed .280 has limited native evidence for routing the import result from three documents plus one skipped file, returning to review with Back, and preserving the editor draft/Undo/Redo. This does not accept every batch, a full restart workflow, ordinary mouse interaction, or visual presentation.
+
+## Export one blueprint
+
+1. Choose a saved card and open **Export file**.
+2. Set format, name, and folder. Choose **BuildWorks JSON** or **ZIP + BuildWorks** for the full document.
+3. For PlanBuild, read the loss review; its final button is **Export with losses**. Ordinary export uses **Confirm export**. Retain the full BuildWorks copy.
+4. Check the reported output path. Existing files are not automatically overwritten.
+
+## Export a group
+
+Enable **Choose group** in the export window, mark saved cards, review the selection, and confirm. Group export uses a full BuildWorks ZIP, not every foreign format. Check the output path and selected documents. A detailed result listing each document's name/category/ZIP entry was added in source322 and is included in installed .280. Export receipt correctness has CPU evidence; the limited native import run is not a native export acceptance test.
+
+## Send a file to another player
+
+1. Save your variant, then select **Share** in either catalogue.
+2. Use **Copy path** or **Open folder**.
+3. Send the indicated `.buildworks.json` yourself. The recipient uses Import file and reviews the contents.
+
+**Expected result:** a file containing the saved version. This does not publish it to the server and is not direct in-game player transfer; that workflow remains unfinished.
+
+**Common failure:** the file was saved but the catalogue did not refresh. Use **Refresh catalogue** instead of importing again. If the portable file failed, retry Share without creating a new card. The share folder may not exist before the first save/share and is not an automatic import source.
