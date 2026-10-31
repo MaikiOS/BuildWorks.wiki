@@ -3,6 +3,21 @@
 **English** | [Русский](https://github.com/MaikiOS/BuildWorks/wiki/Editor-RU)
 
 
+**Updated 31 October 2026. Issued private alpha: 0.19.328.** This is not a public beta or a Thunderstore package. [Version and limits](https://github.com/MaikiOS/BuildWorks/blob/main/docs/ALPHA_0.19.328.md).
+
+The internal 0.19.329 candidate has passed eight bounded native data checks. Four direct producer-profile checks (.blueprint/.vbuild) have passed independent review. Acceptance of 2.17 covers codec/profile data only in the internal 0.19.329 candidate. Strict player-state endpoints differ; the cause is not established. Inventory, source files and catalogue content hashes were preserved; the ordinary-save comparison covered metadata only. This run does not establish UI, world construction, new visual frames, networking or a cold-process test. The next requirement is 2.18; the 2.16 HOLD is unchanged. The .280 examples and 23 October captures describe their historical version; they do not validate 0.19.328 or the 0.19.329 candidate.
+
+## Alpha328 controls
+
+**5.8 — copy while dragging.** Select a piece or group, hold **Alt**, then drag a Move gizmo arrow or plane handle. A real movement previews a copy from the original pose; the original stays still. Holding Alt or clicking without movement must not create a copy/history entry. Release LMB to commit once; **Esc** cancels. Check **Ctrl+Z/Ctrl+Y** for Undo/Redo. See [Controls](https://github.com/MaikiOS/BuildWorks/blob/main/docs/CONTROLS.md). Targeted Unity input and earlier isolated native X/XY gestures were checked; full native group/axis coverage, save/reopen, metadata/focus and the full copy/storage corpus remain open. An existing screenshot shows a preview, not a completed native copy.
+
+**5.7 — optional structural estimate.** Open **Display → Check structural support**; it starts **off**. Set **Ground level Y (m)** yourself: default0, negative and fractional values allowed. The chosen flat ground stays fixed during edits/Undo/Redo and does not reshape world terrain. Blue means maximum support; red can still meet the minimum and does not by itself mean certain collapse. Grey/Unknown means unverified, not safe. Read the selected support/minimum/source or uncertainty reason in the panel. Editing and saving remain available; Valheim separately validates the actual construction site, payment and permissions.
+
+The accepted R14g native smoke used one real woodwall/profile100max/10min: Y0→−20→0 produced support100→0→100 without changing document revision. It used UnityEvent/TMP callbacks and a setter for those controls, not physical mouse/text entry. No final native colour screenshot, new structural cold-process run, multiplayer/host+remote, large-blueprint performance or full module acceptance is claimed. The 8 ms scheduling budget is soft, not a maximum frame-time guarantee. Missing/unsupported data remains Unknown. If a test fails, send a fresh BepInEx/LogOutput.log, game/mod versions, the blueprint and exact context; retain normal costs and permissions.
+
+
+
+
 [Home](https://github.com/MaikiOS/BuildWorks/wiki/Home) · [Saving](https://github.com/MaikiOS/BuildWorks/wiki/Catalog)
 
 ## Purpose and starting point

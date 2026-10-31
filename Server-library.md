@@ -3,6 +3,13 @@
 **English** | [Русский](https://github.com/MaikiOS/BuildWorks/wiki/Server-library-RU)
 
 
+**Updated 31 October 2026. Issued private alpha: 0.19.328.** This is not a public beta or a Thunderstore package. [Version and limits](https://github.com/MaikiOS/BuildWorks/blob/main/docs/ALPHA_0.19.328.md).
+
+The internal 0.19.329 candidate has passed eight bounded native data checks. Four direct producer-profile checks (.blueprint/.vbuild) have passed independent review. Acceptance of 2.17 covers codec/profile data only in the internal 0.19.329 candidate. Strict player-state endpoints differ; the cause is not established. Inventory, source files and catalogue content hashes were preserved; the ordinary-save comparison covered metadata only. This run does not establish UI, world construction, new visual frames, networking or a cold-process test. The next requirement is 2.18; the 2.16 HOLD is unchanged. The .280 examples and 23 October captures describe their historical version; they do not validate 0.19.328 or the 0.19.329 candidate.
+
+
+
+
 [Home](https://github.com/MaikiOS/BuildWorks/wiki/Home) · [File sharing](https://github.com/MaikiOS/BuildWorks/wiki/Import-export)
 
 **Validation boundary:** the panel and in-process checks exist; host+remote, live permission refusals, reconnect, and restart are not yet accepted. New offer/receipt foundations in source do not mean direct player transfer is connected. Use **Share** files for ordinary exchange.
