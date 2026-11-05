@@ -2,17 +2,14 @@
 
 **English** | [Русский](https://github.com/MaikiOS/BuildWorks/wiki/Import-export-RU)
 
-**Known issue in alpha 0.19.328:** 27 producer prefab names differ in letter case from the native registry. This is not fixed in the issued package; review missing parts on import. The correction and successful 251/502-part catalogue checks belong only to the internal 0.19.329 candidate. Eight bounded native data checks are accepted for that candidate. Four direct producer-profile checks (.blueprint/.vbuild) have passed independent review. Acceptance of 2.17 covers codec/profile data only in the internal 0.19.329 candidate. Gameplay sections 3–13 and multiplayer remain open.
+**Installable alpha: 0.19.329.** [Download and release notes](https://github.com/MaikiOS/BuildWorks/releases/tag/v0.19.329-alpha). The original 2 November ZIP is unchanged; its internal “private test candidate” wording describes its manual-test origin. This is an alpha prerelease; beta follows completion of the full agreed goal. No Thunderstore upload is included.
+
+2.17 planner and 2.18 Innangard are accepted for bounded format/capture-data profiles. Later Unbound source changes are not in the .329 archive; the full paid game journey remains open. [Current boundaries](https://github.com/MaikiOS/BuildWorks/blob/main/docs/CURRENT_STATUS.md).
 
 
 
-**Updated 31 October 2026. Issued private alpha: 0.19.328.** This is not a public beta or a Thunderstore package. [Version and limits](https://github.com/MaikiOS/BuildWorks/blob/main/docs/ALPHA_0.19.328.md).
-
-The internal 0.19.329 candidate has passed eight bounded native data checks. Four direct producer-profile checks (.blueprint/.vbuild) have passed independent review. Acceptance of 2.17 covers codec/profile data only in the internal 0.19.329 candidate. Strict player-state endpoints differ; the cause is not established. Inventory, source files and catalogue content hashes were preserved; the ordinary-save comparison covered metadata only. This run does not establish UI, world construction, new visual frames, networking or a cold-process test. The next requirement is 2.18; the 2.16 HOLD is unchanged. The .280 examples and 23 October captures describe their historical version; they do not validate 0.19.328 or the 0.19.329 candidate.
 
 ## Current profiles and losses
-
-Each format is bounded by its pinned producer/reader.2.1–2.15 retain their stated acceptance limits. Planner 2.17 is accepted only for codec/profile data in internal 0.19.329; full gameplay remains separate. Two326planner consumer files and the four author-supplied PlanBuild originals do not prove complete gameplay behavior. Raw stays inert, missing records are kept by default and explicit omission is warned. A full BuildWorks companion/archive does not replace native application.
 
 
 
