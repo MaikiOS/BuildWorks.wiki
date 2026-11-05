@@ -8,4 +8,6 @@ Accepted development source: `32f70d3293f9ccfebcedbf2f60083e23fdd92b84`; documen
 
 The .329 archive has bounded acceptance for one wall-overlap chest costing 10 Wood and a wall cooking station rotated 90 degrees costing 2 Wood, followed by a new-process reload; the chest opens. Poses were set with virtual transform fields and confirmed through native placement. Physical mouse/gizmo input was not re-proved. The container-only NoContact negative had 2 Wood; a sufficiently funded negative and cooking/fire/food/fuel remain untested. Old 329h preservation UNKNOWN/HOLD and planner strictPlayerStateSame=false are retained. Full module and host+remote acceptance remain open.
 
+**Planned F9 changes — 5 November:** selected transformation point, support chains for ordinary furniture/chests/crafting objects, a world grid, editor-consistent G/R/S and explicit scale within the existing 1–1000% range. Requirements only; causes and fixes are unverified and no implementation/release version is assigned. The planned support policy supersedes the earlier blanket container exclusion; alpha 0.19.329 keeps its released behaviour. [Five requirements and boundaries](https://github.com/MaikiOS/BuildWorks/blob/main/docs/ROADMAP.md#f9-planned-20261105).
+
 [Roadmap](https://github.com/MaikiOS/BuildWorks/blob/main/docs/ROADMAP.md)
