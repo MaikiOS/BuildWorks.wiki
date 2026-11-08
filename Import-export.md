@@ -2,14 +2,24 @@
 
 **English** | [Русский](https://github.com/MaikiOS/BuildWorks/wiki/Import-export-RU)
 
-**Installable alpha: 0.19.329.** [Download and release notes](https://github.com/MaikiOS/BuildWorks/releases/tag/v0.19.329-alpha). The original 2 November ZIP is unchanged; its internal “private test candidate” wording describes its manual-test origin. This is an alpha prerelease; beta follows completion of the full agreed goal. No Thunderstore upload is included.
+**Installable alpha 0.19.330.** [Download the archive and read the release notes](https://github.com/MaikiOS/BuildWorks/releases/tag/v0.19.330-alpha).
 
-2.17 planner and 2.18 Innangard are accepted for bounded format/capture-data profiles. Later Unbound source changes are not in the .329 archive; the full paid game journey remains open. [Current boundaries](https://github.com/MaikiOS/BuildWorks/blob/main/docs/CURRENT_STATUS.md).
+The status page lists the verified planner and Innangard import and capture cases. The steps below cover Unbound file exchange. [Verified formats](https://github.com/MaikiOS/BuildWorks/blob/main/docs/CURRENT_STATUS.md).
 
 
 
 
 ## Current profiles and losses
+
+<a id="unbound-vtbp"></a>
+
+### Import and export with Unbound
+
+1. Open **Import file** in the hammer or editor catalogue and select a `.vtbp` file. In the review, check the parts and any warnings about data that BuildWorks can only preserve. Confirm to add the blueprint to your library.
+2. Open the blueprint in the editor and choose **Save As**. Give the copy a distinct name and reopen it from the library for later edits.
+3. Open **Export file**, select **Unbound vtbp 2**, review the result and confirm. Use `.buildworks.json` for BuildWorks and `.vtbp` for Unbound. If the `.vtbp` export is blocked, the review gives the reason. You can save a full copy separately in BuildWorks format.
+
+These commands were checked against the .330 source. Construction, equipment return and reloading in game still need verification for this workflow.
 
 
 
