@@ -1,5 +1,7 @@
 # Разработка
 
+**Исходники разработки .371:** [управление, строительство, чертежи, зависимости, планы и границы проверки](https://github.com/MaikiOS/BuildWorks/wiki/Source-0.19.371-RU). Публичный установочный релиз: [альфа .330](https://github.com/MaikiOS/BuildWorks/releases/tag/v0.19.330-alpha). Старый текст ниже относится к прежним версиям, если не указано иное.
+
 [English](https://github.com/MaikiOS/BuildWorks/wiki/Development)
 
 **Установочная альфа: 0.19.330.** [Архив и примечания](https://github.com/MaikiOS/BuildWorks/releases/tag/v0.19.330-alpha).

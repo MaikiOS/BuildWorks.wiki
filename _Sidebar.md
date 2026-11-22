@@ -2,6 +2,8 @@
 
 ## English
 
+- [Source .371: controls and evidence](https://github.com/MaikiOS/BuildWorks/wiki/Source-0.19.371)
+
 - [Home](https://github.com/MaikiOS/BuildWorks/wiki/Home)
 - [Installation](https://github.com/MaikiOS/BuildWorks/wiki/Installation)
 - [First blueprint](https://github.com/MaikiOS/BuildWorks/wiki/Quick-start)
@@ -19,6 +21,8 @@
 - [Capture backlog](https://github.com/MaikiOS/BuildWorks/wiki/MEDIA_PLAN)
 
 ## Русский
+
+- [Исходники .371: управление и проверка](https://github.com/MaikiOS/BuildWorks/wiki/Source-0.19.371-RU)
 
 - [Главная](https://github.com/MaikiOS/BuildWorks/wiki/Home-RU)
 - [Установка](https://github.com/MaikiOS/BuildWorks/wiki/Installation-RU)
