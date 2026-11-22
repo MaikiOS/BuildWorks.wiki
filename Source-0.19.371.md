@@ -15,7 +15,7 @@ This repository contains the development source snapshot for 0.19.371. The publi
 
 ## Default controls
 
-In the source defaults, F9 enters precision placement; Alt+BackQuote controls grid display and Shift+Q/E changes the step. Left Alt+E controls snapping when the active context permits it. J selects surface nodes or centers, K cycles the surface rotation step, H toggles face alignment, L controls the guide rail and P controls rug pass-through. BackQuote is the key beside 1 (Ё on a Russian keyboard). Bindings and availability are contextual; the in-game HUD and configuration show the effective controls. These defaults describe .371 source, not the public .330 ZIP.
+In the source defaults, F9 enters precision placement; Alt+BackQuote controls grid display and Shift+Q/E changes the step. Left Alt+E controls snapping when the active context permits it. J selects surface nodes or centers, K cycles the surface rotation step, H toggles face alignment, L controls the guide rail and P controls rug pass-through. BackQuote is the key beside 1. Bindings and availability are contextual; the in-game HUD and configuration show the effective controls. These defaults describe .371 source, not the public .330 ZIP.
 
 Bare BackQuote toggles the ordinary hammer's additional points. The grid follows the surface under the aim automatically; the former Left Alt+Q surface switch was removed. With the hammer, L opens guide marking, Q/E select Line, Curve or Fill, and the left mouse button marks points. Enter advances the marking or previews the plan, then starts an eligible supported plan; Shift+Enter saves without starting. Backspace removes the last mark or returns a curve preview to editing. The actual HUD and final native validation govern each state.
 
